@@ -1,0 +1,45 @@
+# Datenschutzerklärung – IRL4YOU TTS-Chat
+
+Stand: 13. Dezember 2026
+
+**Kurz gesagt:** Wir sammeln, speichern und teilen keine Daten. Es gibt keine Werbung, keine Analyse- und keine Absturzdienste, kein Konto bei uns.
+
+**Was die App macht.** IRL4YOU TTS-Chat liest Chat-Nachrichten von Twitch und YouTube mit der Sprachausgabe deines Handys vor. Du kannst dafür den Server nutzen, den du selbst betreibst, oder den Direktmodus „Ohne Server“.
+
+**Auf deinem Handy gespeichert (nur lokal, kein Backup):** Server-Adresse und Zugangs-Token, Kanalliste, Filter, Sperrliste, Aussprache, Sprache und Stimme. Wenn du dich bei Twitch anmeldest (nur für Schreiben und Moderation, per Geräte-Code): Zugangs- und Erneuerungs-Token, Twitch-Nutzer-ID und -Name. Das Protokoll liegt nur im Speicher und wird nur geteilt, wenn du es selbst teilst.
+
+**Dein Server.** Mit einem Server verbindet sich die App nur mit der Adresse, die du einträgst. Dorthin gehen Token und die Kanalliste. Der Server speichert Chat-Nachrichten zeitlich begrenzt (Standard 24 Stunden) und führt Zugriffsprotokolle mit IP-Adressen. Wer einen Server betreibt, auch für andere, ist dafür selbst verantwortlich. Trägst du eine Adresse mit „http://“ ein, ist die Verbindung nicht verschlüsselt.
+
+**Direktmodus.** Ohne Server liest die App den Chat selbst: bei Twitch anonym oder mit deiner Anmeldung, bei YouTube über die öffentlichen Live-Chat-Seiten (inoffiziell, ohne Gewähr, kann sich ändern). Twitch und YouTube sehen dabei deine IP-Adresse und den Kanal. Verpasste Twitch-Nachrichten holt die App bei recent-messages.robotty.de (Drittanbieter; sieht IP-Adresse und Kanalname). Emote-Bilder lädt sie von static-cdn.jtvnw.net, cdn.7tv.app, cdn.betterttv.net und cdn.frankerfacez.com (diese sehen die IP-Adresse).
+
+**Sprachausgabe.** Geräte-Stimmen (Android-Sprachausgabe) laufen lokal. Nur wenn du eine Online-Stimme wählst, schickt dein Server den Text der jeweiligen Nachricht an einen Microsoft-Sprachdienst (inoffizielle Schnittstelle, ohne Gewähr) und bekommt die Sprache als Audio zurück.
+
+**Hintergrundbetrieb.** Beim Vorlesen läuft die App als Dienst mit sichtbarer Benachrichtigung und hält das Gerät wach.
+
+**Berechtigungen.** Internet und Netzwerkstatus (Verbindung), Benachrichtigungen (Dienst), Dienst im Vordergrund und „Gerät wach halten“ (Vorlesen bei gesperrtem Bildschirm). Kein Standort, keine Kamera, kein Mikrofon, keine Kontakte.
+
+**Kontakt:** irl4you01@gmail.com
+
+---
+
+# Privacy Policy – IRL4YOU TTS-Chat
+
+Last updated: December 13, 2026
+
+**In short:** we do not collect, store or share any data. There are no ads, no analytics or crash reporting services, and no account with us.
+
+**What the app does.** IRL4YOU TTS-Chat reads Twitch and YouTube chat messages aloud with your phone's text-to-speech. You can use a server you run yourself, or the “No server” direct mode.
+
+**Stored on your phone (local only, no backup):** server address and access token, channel list, filters, block list, pronunciation, language and voice. If you sign in to Twitch (only for writing and moderation, via device code): access and refresh tokens, Twitch user ID and name. The log is kept in memory only and shared only if you share it yourself.
+
+**Your server.** With a server, the app connects only to the address you enter. The token and the channel list go there. The server stores chat messages for a limited time (default 24 hours) and keeps access logs with IP addresses. Whoever runs a server, including for others, is responsible for it. If you enter an address starting with “http://”, the connection is not encrypted.
+
+**Direct mode.** Without a server the app reads chat itself: from Twitch anonymously or with your sign-in, from YouTube via the public live chat pages (unofficial, without warranty, may change). Twitch and YouTube see your IP address and the channel. The app fetches missed Twitch messages from recent-messages.robotty.de (third party; sees IP address and channel name). It loads emote images from static-cdn.jtvnw.net, cdn.7tv.app, cdn.betterttv.net and cdn.frankerfacez.com (they see the IP address).
+
+**Speech.** Device voices (Android text-to-speech) run locally. Only if you choose an online voice, your server sends the text of the message to a Microsoft speech service (unofficial interface, without warranty) and receives the speech as audio.
+
+**Background operation.** While reading aloud, the app runs as a service with a visible notification and keeps the device awake.
+
+**Permissions.** Internet and network state (connection), notifications (service), foreground service and “keep device awake” (reading aloud with the screen off). No location, no camera, no microphone, no contacts.
+
+**Contact:** irl4you01@gmail.com
