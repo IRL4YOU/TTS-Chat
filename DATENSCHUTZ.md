@@ -16,6 +16,8 @@ Stand: 14. Dezember 2026
 
 **Kick (optional).** Trägst du einen Kick-Kanal ein, verbindet sich dein Handy direkt mit den Servern von Kick und liest den öffentlichen Chat mit, ohne Anmeldung. Kick sieht dabei deine IP-Adresse. Der Kanalname bleibt nur auf deinem Handy; wir erhalten nichts davon.
 
+**Sicherung (optional).** Du kannst deine Einstellungen als Datei sichern, auf Wunsch mit Passwort verschlüsselt. Die Datei entsteht nur auf deinem Handy beziehungsweise dort, wohin du sie teilst; wir erhalten sie nicht. Ohne Passwort enthält sie keinen Server-Schlüssel.
+
 **Sprachausgabe.** Geräte-Stimmen (Android-Sprachausgabe) laufen lokal. Nur wenn du eine Online-Stimme wählst, schickt dein Server den Text der jeweiligen Nachricht an einen Microsoft-Sprachdienst (inoffizielle Schnittstelle, ohne Gewähr) und bekommt die Sprache als Audio zurück.
 
 **Hintergrundbetrieb.** Beim Vorlesen läuft die App als Dienst mit sichtbarer Benachrichtigung und hält das Gerät wach.
@@ -43,6 +45,8 @@ Last updated: December 14, 2026
 **Browser sources (optional, off by default).** You can enter addresses of alert pages (for example from StreamElements). The app loads them invisibly in the background, only plays their sound, and detects when an alert is playing so that chat waits. The operator of the page sees your IP address. The addresses stay on your phone only; we receive nothing.
 
 **Kick (optional).** If you enter a Kick channel, your phone connects directly to Kick's servers and reads the public chat, without signing in. Kick sees your IP address. The channel name stays on your phone only; we receive nothing.
+
+**Backup (optional).** You can save your settings to a file, optionally encrypted with a password. The file is created on your phone only, or wherever you choose to share it; we do not receive it. Without a password it contains no server key.
 
 **Speech.** Device voices (Android text-to-speech) run locally. Only if you choose an online voice, your server sends the text of the message to a Microsoft speech service (unofficial interface, without warranty) and receives the speech as audio.
 
