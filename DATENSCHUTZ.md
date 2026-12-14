@@ -4,7 +4,7 @@ Stand: 14. Dezember 2026
 
 **Kurz gesagt:** Wir sammeln, speichern und teilen keine Daten. Es gibt keine Werbung, keine Analyse- und keine Absturzdienste, kein Konto bei uns.
 
-**Was die App macht.** IRL4YOU TTS-Chat liest Chat-Nachrichten von Twitch und YouTube mit der Sprachausgabe deines Handys vor. Du kannst dafür den Server nutzen, den du selbst betreibst, oder den Direktmodus „Ohne Server“.
+**Was die App macht.** IRL4YOU TTS-Chat liest Chat-Nachrichten von Twitch, YouTube und Kick mit der Sprachausgabe deines Handys vor. Du kannst dafür den Server nutzen, den du selbst betreibst, oder den Direktmodus „Ohne Server“.
 
 **Auf deinem Handy gespeichert (nur lokal, kein Backup):** Server-Adresse und Zugangs-Token, Kanalliste, Filter, Sperrliste, Aussprache, Sprache und Stimme sowie deine eigenen Notizen zu Chat-Nutzern. Wenn du dich bei Twitch anmeldest (nur für Schreiben, Moderation, Live-Status mit Zuschauerzahl, Ereignisse und Titel/Kategorie deines Kanals, per Geräte-Code): Zugangs- und Erneuerungs-Token, Twitch-Nutzer-ID und -Name. Die Eventliste und das Protokoll liegen nur im Speicher und werden nur geteilt, wenn du es selbst teilst.
 
@@ -13,6 +13,8 @@ Stand: 14. Dezember 2026
 **Direktmodus.** Ohne Server liest die App den Chat selbst: bei Twitch anonym oder mit deiner Anmeldung, bei YouTube über die öffentlichen Live-Chat-Seiten (inoffiziell, ohne Gewähr, kann sich ändern). Twitch und YouTube sehen dabei deine IP-Adresse und den Kanal. Verpasste Twitch-Nachrichten holt die App bei recent-messages.robotty.de (Drittanbieter; sieht IP-Adresse und Kanalname). Emote-Bilder lädt sie von static-cdn.jtvnw.net, cdn.7tv.app, cdn.betterttv.net und cdn.frankerfacez.com (diese sehen die IP-Adresse).
 
 **Browserquellen (optional, standardmäßig aus).** Du kannst Adressen von Alert-Seiten (zum Beispiel von StreamElements) eintragen. Die App lädt sie unsichtbar im Hintergrund, spielt nur deren Ton ab und erkennt, wann ein Alert läuft, damit der Chat so lange wartet. Der Betreiber der Seite sieht dabei deine IP-Adresse. Die Adressen bleiben nur auf deinem Handy; wir erhalten nichts davon.
+
+**Kick (optional).** Trägst du einen Kick-Kanal ein, verbindet sich dein Handy direkt mit den Servern von Kick und liest den öffentlichen Chat mit, ohne Anmeldung. Kick sieht dabei deine IP-Adresse. Der Kanalname bleibt nur auf deinem Handy; wir erhalten nichts davon.
 
 **Sprachausgabe.** Geräte-Stimmen (Android-Sprachausgabe) laufen lokal. Nur wenn du eine Online-Stimme wählst, schickt dein Server den Text der jeweiligen Nachricht an einen Microsoft-Sprachdienst (inoffizielle Schnittstelle, ohne Gewähr) und bekommt die Sprache als Audio zurück.
 
@@ -30,7 +32,7 @@ Last updated: December 14, 2026
 
 **In short:** we do not collect, store or share any data. There are no ads, no analytics or crash reporting services, and no account with us.
 
-**What the app does.** IRL4YOU TTS-Chat reads Twitch and YouTube chat messages aloud with your phone's text-to-speech. You can use a server you run yourself, or the “No server” direct mode.
+**What the app does.** IRL4YOU TTS-Chat reads Twitch, YouTube and Kick chat messages aloud with your phone's text-to-speech. You can use a server you run yourself, or the “No server” direct mode.
 
 **Stored on your phone (local only, no backup):** server address and access token, channel list, filters, block list, pronunciation, language and voice, plus your own notes about chat users. If you sign in to Twitch (only for writing, moderation, live status with viewer count, events, and title/category of your channel, via device code): access and refresh tokens, Twitch user ID and name. The event list and the log are kept in memory only and shared only if you share it yourself.
 
@@ -39,6 +41,8 @@ Last updated: December 14, 2026
 **Direct mode.** Without a server the app reads chat itself: from Twitch anonymously or with your sign-in, from YouTube via the public live chat pages (unofficial, without warranty, may change). Twitch and YouTube see your IP address and the channel. The app fetches missed Twitch messages from recent-messages.robotty.de (third party; sees IP address and channel name). It loads emote images from static-cdn.jtvnw.net, cdn.7tv.app, cdn.betterttv.net and cdn.frankerfacez.com (they see the IP address).
 
 **Browser sources (optional, off by default).** You can enter addresses of alert pages (for example from StreamElements). The app loads them invisibly in the background, only plays their sound, and detects when an alert is playing so that chat waits. The operator of the page sees your IP address. The addresses stay on your phone only; we receive nothing.
+
+**Kick (optional).** If you enter a Kick channel, your phone connects directly to Kick's servers and reads the public chat, without signing in. Kick sees your IP address. The channel name stays on your phone only; we receive nothing.
 
 **Speech.** Device voices (Android text-to-speech) run locally. Only if you choose an online voice, your server sends the text of the message to a Microsoft speech service (unofficial interface, without warranty) and receives the speech as audio.
 
