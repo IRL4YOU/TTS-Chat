@@ -1,6 +1,6 @@
 # Datenschutzerklärung – IRL4YOU TTS-Chat
 
-Stand: 15. Dezember 2026
+Stand: 18. Dezember 2026
 
 **Kurz gesagt:** Wir sammeln, speichern und teilen keine Daten. Es gibt keine Werbung, keine Analyse- und keine Absturzdienste, kein Konto bei uns.
 
@@ -22,6 +22,8 @@ Stand: 15. Dezember 2026
 
 **Sprachausgabe.** Geräte-Stimmen (Android-Sprachausgabe) laufen lokal. Nur wenn du eine Online-Stimme wählst, schickt dein Server den Text der jeweiligen Nachricht an einen Microsoft-Sprachdienst (inoffizielle Schnittstelle, ohne Gewähr) und bekommt die Sprache als Audio zurück.
 
+**ElevenLabs-Stimmen (optional).** Trägst du in den Einstellungen einen eigenen ElevenLabs-Schlüssel ein, sendet die App die Texte, die vorgelesen werden (Name und Nachricht), und deinen Schlüssel direkt an ElevenLabs (api.elevenlabs.io), damit dort die Sprache erzeugt wird. Es gelten die Datenschutzbestimmungen von ElevenLabs. Der Schlüssel bleibt auf deinem Handy (nur mit Passwort in der Sicherung). Ohne Schlüssel wird nichts an ElevenLabs gesendet.
+
 **Hintergrundbetrieb.** Beim Vorlesen läuft die App als Dienst mit sichtbarer Benachrichtigung und hält das Gerät wach.
 
 **Berechtigungen.** Internet und Netzwerkstatus (Verbindung), Benachrichtigungen (Dienst), Dienst im Vordergrund und „Gerät wach halten“ (Vorlesen bei gesperrtem Bildschirm). Kein Standort, keine Kamera, kein Mikrofon, keine Kontakte.
@@ -32,7 +34,7 @@ Stand: 15. Dezember 2026
 
 # Privacy Policy – IRL4YOU TTS-Chat
 
-Last updated: December 15, 2026
+Last updated: December 18, 2026
 
 **In short:** we do not collect, store or share any data. There are no ads, no analytics or crash reporting services, and no account with us.
 
@@ -53,6 +55,8 @@ Last updated: December 15, 2026
 **Backup (optional).** You can save your settings to a file, optionally encrypted with a password. The file is created on your phone only, or wherever you choose to share it; we do not receive it. Without a password it contains no server key.
 
 **Speech.** Device voices (Android text-to-speech) run locally. Only if you choose an online voice, your server sends the text of the message to a Microsoft speech service (unofficial interface, without warranty) and receives the speech as audio.
+
+**ElevenLabs voices (optional).** If you enter your own ElevenLabs key in the settings, the app sends the texts that are read aloud (name and message) and your key directly to ElevenLabs (api.elevenlabs.io) so the speech is generated there. ElevenLabs' privacy terms apply. The key stays on your phone (only in the backup with a password). Without a key nothing is sent to ElevenLabs.
 
 **Background operation.** While reading aloud, the app runs as a service with a visible notification and keeps the device awake.
 
