@@ -28,7 +28,7 @@ Stand: 18. Dezember 2026
 
 **Berechtigungen.** Internet und Netzwerkstatus (Verbindung), Benachrichtigungen (Dienst), Dienst im Vordergrund und „Gerät wach halten“ (Vorlesen bei gesperrtem Bildschirm). Kein Standort, keine Kamera, kein Mikrofon, keine Kontakte.
 
-**Kontakt:** irl4you01@gmail.com
+**Kontakt:** irl4you01@gmail.com · Discord: https://discord.gg/7AQRAQAp4C
 
 ---
 
@@ -62,4 +62,4 @@ Last updated: December 18, 2026
 
 **Permissions.** Internet and network state (connection), notifications (service), foreground service and “keep device awake” (reading aloud with the screen off). No location, no camera, no microphone, no contacts.
 
-**Contact:** irl4you01@gmail.com
+**Contact:** irl4you01@gmail.com · Discord: https://discord.gg/7AQRAQAp4C
