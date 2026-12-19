@@ -1,6 +1,6 @@
 # Datenschutzerklärung – IRL4YOU TTS-Chat
 
-Stand: 18. Dezember 2026
+Stand: 19. Dezember 2026
 
 **Kurz gesagt:** Wir sammeln, speichern und teilen keine Daten. Es gibt keine Werbung, keine Analyse- und keine Absturzdienste, kein Konto bei uns.
 
@@ -8,7 +8,7 @@ Stand: 18. Dezember 2026
 
 **Auf deinem Handy gespeichert (nur lokal, kein Backup):** Server-Adresse und Zugangs-Token, Kanalliste, Filter, Sperrliste, Aussprache, Sprache und Stimme sowie deine eigenen Notizen zu Chat-Nutzern. Wenn du dich bei Twitch anmeldest (nur für Schreiben, das Anzeigen deiner eigenen Smileys, Moderation, Live-Status mit Zuschauerzahl, Ereignisse und Titel/Kategorie deines Kanals sowie Chat-Befehle wie Raid, Ansagen, Shoutout oder Flüstern, wenn du sie in der Schreibleiste benutzt, per Geräte-Code): Zugangs- und Erneuerungs-Token, Twitch-Nutzer-ID und -Name. Die Eventliste und das Protokoll liegen nur im Speicher und werden nur geteilt, wenn du es selbst teilst.
 
-**Dein Server.** Mit einem Server verbindet sich die App nur mit der Adresse, die du einträgst. Dorthin gehen Token und die Kanalliste. Der Server speichert Chat-Nachrichten zeitlich begrenzt (Standard 24 Stunden) und führt Zugriffsprotokolle mit IP-Adressen. Wer einen Server betreibt, auch für andere, ist dafür selbst verantwortlich. Unverschlüsseltes „http://“ lässt die App nur für Adressen im eigenen Netz zu (zum Beispiel 192.168.x.x, 10.x.x.x, localhost, *.local); jede andere Adresse muss „https://“ sein.
+**Dein Server.** Mit einem Server schickt die App Token und Kanalliste nur an die Adresse, die du einträgst. Ist „Befehle anzeigen“ oder „!rename“ eingeschaltet, liest dein Handy die Befehle zusätzlich anonym direkt im Twitch-Chat mit; Twitch sieht dabei deine IP-Adresse und den Kanal. Der Server speichert Chat-Nachrichten zeitlich begrenzt (Standard 24 Stunden) und führt Zugriffsprotokolle mit IP-Adressen. Wer einen Server betreibt, auch für andere, ist dafür selbst verantwortlich. Unverschlüsseltes „http://“ lässt die App nur für Adressen im eigenen Netz zu (zum Beispiel 192.168.x.x, 10.x.x.x, localhost, *.local); jede andere Adresse muss „https://“ sein.
 
 **Direktmodus.** Ohne Server liest die App den Chat selbst: bei Twitch anonym oder mit deiner Anmeldung, bei YouTube über die öffentlichen Live-Chat-Seiten (inoffiziell, ohne Gewähr, kann sich ändern). Twitch und YouTube sehen dabei deine IP-Adresse und den Kanal. Verpasste Twitch-Nachrichten holt die App bei recent-messages.robotty.de (Drittanbieter; sieht IP-Adresse und Kanalname). Emote-Bilder lädt sie von static-cdn.jtvnw.net, cdn.7tv.app, cdn.betterttv.net und cdn.frankerfacez.com (diese sehen die IP-Adresse).
 
@@ -18,7 +18,11 @@ Stand: 18. Dezember 2026
 
 **Kick (optional).** Trägst du einen Kick-Kanal ein, verbindet sich dein Handy direkt mit den Servern von Kick und liest den öffentlichen Chat mit, ohne Anmeldung. Kick sieht dabei deine IP-Adresse. Der Kanalname bleibt nur auf deinem Handy; wir erhalten nichts davon.
 
-**Sicherung (optional).** Du kannst deine Einstellungen als Datei sichern, auf Wunsch mit Passwort verschlüsselt. Die Datei entsteht nur auf deinem Handy beziehungsweise dort, wohin du sie teilst; wir erhalten sie nicht. Ohne Passwort enthält sie keinen Server-Schlüssel.
+**Sicherung (optional).** Du kannst deine Einstellungen als Datei sichern, auf Wunsch mit Passwort verschlüsselt. Die Datei entsteht nur auf deinem Handy beziehungsweise dort, wohin du sie teilst; wir erhalten sie nicht. Ohne Passwort enthält sie keinen Server-Schlüssel. Sie enthält auch die Umbenennen-Liste. Ohne Passwort fehlen außerdem Alert-Adressen und Anbieter-Schlüssel.
+
+**Kamera-Akku (optional, standardmäßig aus).** Die App empfängt im eigenen WLAN oder Hotspot den Akkustand, den IRL4YOU Cam sendet (Kameraname mit Modell, Prozent, lädt ja/nein). Bei niedrigem Stand schreibt sie unter deinem Namen eine Warnung mit Kameraname und Prozentzahl in deinen Twitch-Chat. Die Daten werden nicht an uns gesendet und nicht gespeichert.
+
+**Umbenennen (optional, standardmäßig aus).** Schreibt ein Zuschauer „!rename“, speichert die App Chatnamen und gewünschten Namen nur auf deinem Handy. Ob er lange genug folgt, fragt sie mit deiner Anmeldung bei Twitch ab; auf Wunsch bestätigt sie die Änderung unter deinem Namen im Chat. Du kannst jeden Eintrag ändern oder löschen.
 
 **Sprachausgabe.** Geräte-Stimmen (Android-Sprachausgabe) laufen lokal. Nur wenn du eine Online-Stimme wählst, schickt dein Server den Text der jeweiligen Nachricht an einen Microsoft-Sprachdienst (inoffizielle Schnittstelle, ohne Gewähr) und bekommt die Sprache als Audio zurück.
 
@@ -26,7 +30,7 @@ Stand: 18. Dezember 2026
 
 **Hintergrundbetrieb.** Beim Vorlesen läuft die App als Dienst mit sichtbarer Benachrichtigung und hält das Gerät wach.
 
-**Berechtigungen.** Internet und Netzwerkstatus (Verbindung), Benachrichtigungen (Dienst), Dienst im Vordergrund und „Gerät wach halten“ (Vorlesen bei gesperrtem Bildschirm). Kein Standort, keine Kamera, kein Mikrofon, keine Kontakte.
+**Berechtigungen.** Internet und Netzwerkstatus (Verbindung), WLAN-Rundsendungen empfangen (nur für den Kamera-Akku), Benachrichtigungen (Dienst), Dienst im Vordergrund und „Gerät wach halten“ (Vorlesen bei gesperrtem Bildschirm). Kein Standort, keine Kamera, kein Mikrofon, keine Kontakte.
 
 **Kontakt:** irl4you01@gmail.com · Discord: https://discord.gg/7AQRAQAp4C
 
@@ -34,7 +38,7 @@ Stand: 18. Dezember 2026
 
 # Privacy Policy – IRL4YOU TTS-Chat
 
-Last updated: December 18, 2026
+Last updated: December 19, 2026
 
 **In short:** we do not collect, store or share any data. There are no ads, no analytics or crash reporting services, and no account with us.
 
@@ -42,7 +46,7 @@ Last updated: December 18, 2026
 
 **Stored on your phone (local only, no backup):** server address and access token, channel list, filters, block list, pronunciation, language and voice, plus your own notes about chat users. If you sign in to Twitch (only for writing, showing your own emotes, moderation, live status with viewer count, events, and title/category of your channel, as well as chat commands such as raid, announcements, shoutout or whisper when you use them in the message bar, via device code): access and refresh tokens, Twitch user ID and name. The event list and the log are kept in memory only and shared only if you share it yourself.
 
-**Your server.** With a server, the app connects only to the address you enter. The token and the channel list go there. The server stores chat messages for a limited time (default 24 hours) and keeps access logs with IP addresses. Whoever runs a server, including for others, is responsible for it. The app allows unencrypted “http://” only for addresses in your own network (for example 192.168.x.x, 10.x.x.x, localhost, *.local); every other address must use “https://”.
+**Your server.** With a server, the app sends the token and channel list only to the address you enter. If “show commands” or “!rename” is on, your phone also reads the commands anonymously from Twitch chat directly; Twitch sees your IP address and the channel. The server stores chat messages for a limited time (default 24 hours) and keeps access logs with IP addresses. Whoever runs a server, including for others, is responsible for it. The app allows unencrypted “http://” only for addresses in your own network (for example 192.168.x.x, 10.x.x.x, localhost, *.local); every other address must use “https://”.
 
 **Direct mode.** Without a server the app reads chat itself: from Twitch anonymously or with your sign-in, from YouTube via the public live chat pages (unofficial, without warranty, may change). Twitch and YouTube see your IP address and the channel. The app fetches missed Twitch messages from recent-messages.robotty.de (third party; sees IP address and channel name). It loads emote images from static-cdn.jtvnw.net, cdn.7tv.app, cdn.betterttv.net and cdn.frankerfacez.com (they see the IP address).
 
@@ -52,7 +56,11 @@ Last updated: December 18, 2026
 
 **Kick (optional).** If you enter a Kick channel, your phone connects directly to Kick's servers and reads the public chat, without signing in. Kick sees your IP address. The channel name stays on your phone only; we receive nothing.
 
-**Backup (optional).** You can save your settings to a file, optionally encrypted with a password. The file is created on your phone only, or wherever you choose to share it; we do not receive it. Without a password it contains no server key.
+**Backup (optional).** You can save your settings to a file, optionally encrypted with a password. The file is created on your phone only, or wherever you choose to share it; we do not receive it. Without a password it contains no server key. It also contains the rename list. Without a password, alert addresses and provider keys are left out as well.
+
+**Camera battery (optional, off by default).** On your own Wi-Fi or hotspot the app receives the battery level sent by IRL4YOU Cam (camera name with model, percentage, charging yes/no). When it is low, the app posts a warning with camera name and percentage to your Twitch chat in your name. The data is not sent to us and not stored.
+
+**Renaming (optional, off by default).** When a viewer writes “!rename”, the app stores the chat name and the requested name on your phone only. It asks Twitch, using your sign-in, whether the viewer has followed long enough, and can confirm the change in chat in your name. You can edit or delete every entry.
 
 **Speech.** Device voices (Android text-to-speech) run locally. Only if you choose an online voice, your server sends the text of the message to a Microsoft speech service (unofficial interface, without warranty) and receives the speech as audio.
 
@@ -60,6 +68,6 @@ Last updated: December 18, 2026
 
 **Background operation.** While reading aloud, the app runs as a service with a visible notification and keeps the device awake.
 
-**Permissions.** Internet and network state (connection), notifications (service), foreground service and “keep device awake” (reading aloud with the screen off). No location, no camera, no microphone, no contacts.
+**Permissions.** Internet and network state (connection), receiving Wi-Fi broadcasts (camera battery only), notifications (service), foreground service and “keep device awake” (reading aloud with the screen off). No location, no camera, no microphone, no contacts.
 
 **Contact:** irl4you01@gmail.com · Discord: https://discord.gg/7AQRAQAp4C
