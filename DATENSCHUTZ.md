@@ -26,6 +26,8 @@ Stand: 20. Dezember 2026
 
 **Kanalsuche.** Bist du bei Twitch angemeldet, schickt die App beim Tippen im Kanalfeld den Namensanfang an die Twitch-Suche.
 
+**Weitere mitgelesene Kanäle.** Bist du bei Twitch angemeldet, fragt die App auch für bis zu drei weitere mitgelesene Kanäle Titel, Kategorie und gemeinsamen Chat bei Twitch ab.
+
 **Begrüßung Neuer (optional, standardmäßig aus).** Die App schreibt unter deinem Namen einen Gruß in deinen eigenen Kanal; die Texte bleiben auf deinem Handy.
 
 **Sprachausgabe.** Geräte-Stimmen (Android-Sprachausgabe) laufen lokal. Nur wenn du eine Online-Stimme wählst, schickt dein Server den Text der jeweiligen Nachricht an einen Microsoft-Sprachdienst (inoffizielle Schnittstelle, ohne Gewähr) und bekommt die Sprache als Audio zurück.
@@ -67,6 +69,8 @@ Last updated: December 20, 2026
 **Renaming (optional, off by default).** When a viewer writes “!rename”, the app stores the chat name and the requested name on your phone only. It asks Twitch, using your sign-in, whether the viewer has followed long enough, and can confirm the change in chat in your name. You can edit or delete every entry.
 
 **Channel search.** If you are signed in to Twitch, the app sends the beginning of the name you type in the channel field to Twitch search.
+
+**Other channels you listen to.** If you are signed in to Twitch, the app also asks Twitch for the title, category and shared chat of up to three other channels you listen to.
 
 **Greeting newcomers (optional, off by default).** The app posts a greeting in your own channel in your name; the texts stay on your phone.
 
