@@ -20,7 +20,7 @@ Stand: 20. Dezember 2026
 
 **Sicherung (optional).** Du kannst deine Einstellungen als Datei sichern, auf Wunsch mit Passwort verschlüsselt. Die Datei entsteht nur auf deinem Handy beziehungsweise dort, wohin du sie teilst; wir erhalten sie nicht. Ohne Passwort enthält sie keinen Server-Schlüssel. Sie enthält auch die Umbenennen-Liste. Ohne Passwort fehlen außerdem Alert-Adressen und Anbieter-Schlüssel.
 
-**Kamera-Akku (optional, standardmäßig aus).** Die App empfängt im eigenen WLAN oder Hotspot den Akkustand, den IRL4YOU Cam sendet (Kameraname mit Modell, Prozent, lädt ja/nein). Bei niedrigem Stand schreibt sie unter deinem Namen eine Warnung mit Kameraname und Prozentzahl in deinen Twitch-Chat. Die Daten werden nicht an uns gesendet und nicht gespeichert.
+**Kamera-Akku (optional, standardmäßig aus).** Die App empfängt im eigenen WLAN oder Hotspot den Akkustand, den IRL4YOU Cam sendet (Kameraname mit Modell, Prozent, lädt ja/nein). Bei niedrigem Stand schreibt sie unter deinem Namen eine Warnung mit Kameraname und Prozentzahl in deinen Twitch-Chat. Die Daten werden nicht an uns gesendet und nicht gespeichert. Ebenso empfängt sie auf Wunsch Bitrate und Verbindungsverzögerung (RTT) und zeigt sie in der Kopfzeile an; diese Werte werden nicht gesendet und nicht gespeichert.
 
 **Umbenennen (optional, standardmäßig aus).** Schreibt ein Zuschauer „!rename“, speichert die App Chatnamen und gewünschten Namen nur auf deinem Handy. Ob er lange genug folgt, fragt sie mit deiner Anmeldung bei Twitch ab; auf Wunsch bestätigt sie die Änderung unter deinem Namen im Chat. Du kannst jeden Eintrag ändern oder löschen.
 
@@ -64,7 +64,7 @@ Last updated: December 20, 2026
 
 **Backup (optional).** You can save your settings to a file, optionally encrypted with a password. The file is created on your phone only, or wherever you choose to share it; we do not receive it. Without a password it contains no server key. It also contains the rename list. Without a password, alert addresses and provider keys are left out as well.
 
-**Camera battery (optional, off by default).** On your own Wi-Fi or hotspot the app receives the battery level sent by IRL4YOU Cam (camera name with model, percentage, charging yes/no). When it is low, the app posts a warning with camera name and percentage to your Twitch chat in your name. The data is not sent to us and not stored.
+**Camera battery (optional, off by default).** On your own Wi-Fi or hotspot the app receives the battery level sent by IRL4YOU Cam (camera name with model, percentage, charging yes/no). When it is low, the app posts a warning with camera name and percentage to your Twitch chat in your name. The data is not sent to us and not stored. Likewise, if you wish, it receives bitrate and connection delay (RTT) and shows them in the header; these values are not sent and not stored.
 
 **Renaming (optional, off by default).** When a viewer writes “!rename”, the app stores the chat name and the requested name on your phone only. It asks Twitch, using your sign-in, whether the viewer has followed long enough, and can confirm the change in chat in your name. You can edit or delete every entry.
 
