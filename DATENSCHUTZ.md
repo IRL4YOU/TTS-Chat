@@ -22,6 +22,8 @@ Stand: 20. Dezember 2026
 
 **Kamera-Akku (optional, standardmäßig aus).** Die App empfängt im eigenen WLAN oder Hotspot den Akkustand, den IRL4YOU Cam sendet (Kameraname mit Modell, Prozent, lädt ja/nein). Bei niedrigem Stand schreibt sie unter deinem Namen eine Warnung mit Kameraname und Prozentzahl in deinen Twitch-Chat. Die Daten werden nicht an uns gesendet und nicht gespeichert. Ebenso empfängt sie auf Wunsch Bitrate und Verbindungsverzögerung (RTT) und zeigt sie in der Kopfzeile an; diese Werte werden nicht gesendet und nicht gespeichert.
 
+**Wer im Chat ist (optional, standardmäßig an).** Die App zeigt in der Chatliste, wer den Kanal betritt oder verlässt. Dafür liest sie bei Twitch mit, wer im Chat ist: in deinem eigenen Kanal und in Kanälen, in denen du Moderator bist, über die Zuschauerliste von Twitch (Berechtigung „Zuschauerliste lesen“, Abfrage alle 20 Sekunden), sonst über die Beitrittsmeldungen des Twitch-Chats. Bist du bei Twitch angemeldet, liest die App diese Meldungen mit deinem Konto mit; dann erscheint dein Konto für andere als stiller Zuschauer in den mitgelesenen Kanälen. Die Namen werden nur in der Chatliste angezeigt, nicht vorgelesen, nicht gespeichert und nicht an uns gesendet. Der Schalter liegt in den Filtern.
+
 **Umbenennen (optional, standardmäßig aus).** Schreibt ein Zuschauer „!rename“, speichert die App Chatnamen und gewünschten Namen nur auf deinem Handy. Ob er lange genug folgt, fragt sie mit deiner Anmeldung bei Twitch ab; auf Wunsch bestätigt sie die Änderung unter deinem Namen im Chat. Du kannst jeden Eintrag ändern oder löschen.
 
 **Kanalsuche.** Bist du bei Twitch angemeldet, schickt die App beim Tippen im Kanalfeld den Namensanfang an die Twitch-Suche.
@@ -65,6 +67,8 @@ Last updated: December 20, 2026
 **Backup (optional).** You can save your settings to a file, optionally encrypted with a password. The file is created on your phone only, or wherever you choose to share it; we do not receive it. Without a password it contains no server key. It also contains the rename list. Without a password, alert addresses and provider keys are left out as well.
 
 **Camera battery (optional, off by default).** On your own Wi-Fi or hotspot the app receives the battery level sent by IRL4YOU Cam (camera name with model, percentage, charging yes/no). When it is low, the app posts a warning with camera name and percentage to your Twitch chat in your name. The data is not sent to us and not stored. Likewise, if you wish, it receives bitrate and connection delay (RTT) and shows them in the header; these values are not sent and not stored.
+
+**Who is in the chat (optional, on by default).** The app shows in the chat list who joins or leaves the channel. To do this it reads from Twitch who is in the chat: in your own channel and in channels where you are a moderator, via Twitch's viewer list (permission “read viewer list”, queried every 20 seconds), otherwise via the join messages of Twitch chat. If you are signed in to Twitch, the app reads these messages with your account; your account then appears to others as a silent viewer in the channels you listen to. The names are only shown in the chat list, not read aloud, not stored and not sent to us. The switch is in the filters.
 
 **Renaming (optional, off by default).** When a viewer writes “!rename”, the app stores the chat name and the requested name on your phone only. It asks Twitch, using your sign-in, whether the viewer has followed long enough, and can confirm the change in chat in your name. You can edit or delete every entry.
 
