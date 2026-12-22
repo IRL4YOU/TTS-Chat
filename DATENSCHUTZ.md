@@ -1,6 +1,6 @@
 # Datenschutzerklärung – IRL4YOU TTS-Chat
 
-Stand: 20. Dezember 2026
+Stand: 22. Dezember 2026
 
 **Kurz gesagt:** Wir sammeln, speichern und teilen keine Daten. Es gibt keine Werbung, keine Analyse- und keine Absturzdienste, kein Konto bei uns.
 
@@ -12,7 +12,7 @@ Stand: 20. Dezember 2026
 
 **Direktmodus.** Ohne Server liest die App den Chat selbst: bei Twitch anonym oder mit deiner Anmeldung, bei YouTube über die öffentlichen Live-Chat-Seiten (inoffiziell, ohne Gewähr, kann sich ändern). Twitch und YouTube sehen dabei deine IP-Adresse und den Kanal. Verpasste Twitch-Nachrichten holt die App bei recent-messages.robotty.de (Drittanbieter; sieht IP-Adresse und Kanalname). Emote-Bilder lädt sie von static-cdn.jtvnw.net, cdn.7tv.app, cdn.betterttv.net und cdn.frankerfacez.com (diese sehen die IP-Adresse).
 
-**Smileys.** Für die Smiley-Leiste und die Anzeige im Chat lädt die App Bilder von Twitch (static-cdn.jtvnw.net) und 7TV (cdn.7tv.app). Die Liste der 7TV-Smileys holt sie bei 7tv.io; 7TV sieht dabei deine IP-Adresse und die Twitch-Nummer des Kanals. Beides lässt sich abschalten („7TV-Smileys im Chat als Bild“ und „Smiley-Leiste beim Schreiben“).
+**Smileys.** Für die Smiley-Leiste und die Anzeige im Chat lädt die App Bilder von Twitch (static-cdn.jtvnw.net), 7TV (cdn.7tv.app), BetterTTV (cdn.betterttv.net), FrankerFaceZ (cdn.frankerfacez.com), Cheer-Smileys bei Bits (Twitch, d3aqoihi2n8ty8.cloudfront.net), Kick (files.kick.com) und die eigenen Smileys eines Kanals von YouTube (Google-Bildserver wie yt3.ggpht.com). Die Smiley-Listen holt sie bei 7tv.io, api.betterttv.net und api.frankerfacez.com; diese sehen deine IP-Adresse und die Nummer des Kanals (bei Twitch die Twitch-Nummer, bei Kick die Kick-Nummer). Alles lässt sich abschalten (je ein Schalter für 7TV, BTTV, FFZ und für die Smileys von Twitch, Kick und YouTube, dazu „Smiley-Leiste beim Schreiben“); ein ausgeschalteter Dienst wird nicht abgefragt.
 
 **Browserquellen (optional, standardmäßig aus).** Du kannst Adressen von Alert-Seiten (zum Beispiel von StreamElements) eintragen. Die App lädt sie unsichtbar im Hintergrund, spielt nur deren Ton ab und erkennt, wann ein Alert läuft, damit der Chat so lange wartet. Der Betreiber der Seite sieht dabei deine IP-Adresse. Die Adressen bleiben nur auf deinem Handy; wir erhalten nichts davon.
 
@@ -46,7 +46,7 @@ Stand: 20. Dezember 2026
 
 # Privacy Policy – IRL4YOU TTS-Chat
 
-Last updated: December 20, 2026
+Last updated: December 22, 2026
 
 **In short:** we do not collect, store or share any data. There are no ads, no analytics or crash reporting services, and no account with us.
 
@@ -58,7 +58,7 @@ Last updated: December 20, 2026
 
 **Direct mode.** Without a server the app reads chat itself: from Twitch anonymously or with your sign-in, from YouTube via the public live chat pages (unofficial, without warranty, may change). Twitch and YouTube see your IP address and the channel. The app fetches missed Twitch messages from recent-messages.robotty.de (third party; sees IP address and channel name). It loads emote images from static-cdn.jtvnw.net, cdn.7tv.app, cdn.betterttv.net and cdn.frankerfacez.com (they see the IP address).
 
-**Emotes.** For the emote bar and the chat view the app loads pictures from Twitch (static-cdn.jtvnw.net) and 7TV (cdn.7tv.app). It gets the list of 7TV emotes from 7tv.io; 7TV sees your IP address and the Twitch ID of the channel. Both can be switched off (“Show 7TV emotes in chat” and the emote bar).
+**Emotes.** For the emote bar and the chat view the app loads pictures from Twitch (static-cdn.jtvnw.net), 7TV (cdn.7tv.app), BetterTTV (cdn.betterttv.net), FrankerFaceZ (cdn.frankerfacez.com), Twitch’s cheer emotes for Bits (d3aqoihi2n8ty8.cloudfront.net), Kick (files.kick.com) and a channel’s own YouTube emotes (Google image servers such as yt3.ggpht.com). It gets the emote lists from 7tv.io, api.betterttv.net and api.frankerfacez.com; they see your IP address and the channel ID (the Twitch ID for Twitch, the Kick ID for Kick). Everything can be switched off (one switch each for 7TV, BTTV, FFZ and for the Twitch, Kick and YouTube emotes, plus the emote bar); a switched-off service is not contacted.
 
 **Browser sources (optional, off by default).** You can enter addresses of alert pages (for example from StreamElements). The app loads them invisibly in the background, only plays their sound, and detects when an alert is playing so that chat waits. The operator of the page sees your IP address. The addresses stay on your phone only; we receive nothing.
 
