@@ -1,8 +1,8 @@
 # Datenschutzerklärung – IRL4YOU TTS-Chat
 
-Stand: 22. Dezember 2026
+Stand: 24. Dezember 2026
 
-**Kurz gesagt:** Wir sammeln, speichern und teilen keine Daten. Es gibt keine Werbung, keine Analyse- und keine Absturzdienste, kein Konto bei uns.
+**Kurz gesagt:** Wir sammeln, speichern und teilen keine Daten. Es gibt keine Werbung, keine Analyse- und keine Absturzdienste, kein Konto bei uns. Ausnahme: die Übersetzung, wenn du sie einschaltest (siehe unten).
 
 **Was die App macht.** IRL4YOU TTS-Chat liest Chat-Nachrichten von Twitch, YouTube und Kick mit der Sprachausgabe deines Handys vor. Du kannst dafür den Server nutzen, den du selbst betreibst, oder den Direktmodus „Ohne Server“.
 
@@ -34,6 +34,8 @@ Stand: 22. Dezember 2026
 
 **Begrüßung Neuer (optional, standardmäßig aus).** Die App schreibt unter deinem Namen einen Gruß in deinen eigenen Kanal; die Texte bleiben auf deinem Handy.
 
+**Übersetzung (optional, standardmäßig aus).** Chat-Nachrichten werden auf deinem Handy mit Google Translate (Google ML Kit) übersetzt; die Nachrichten selbst verlassen das Handy dafür nicht. Beim ersten Einschalten lädt Google Play den Übersetzer nach, und die Sprachdaten kommen von Google. Der Baustein von Google sendet dabei Nutzungs- und Diagnosedaten an Google: Angaben zum Gerät und zur App, eine Kennung je Installation, Leistungs- und Fehlerwerte sowie die eingestellten und erkannten Sprachen. Sie werden verschlüsselt übertragen; wir erhalten sie nicht. Es gelten die Datenschutzbestimmungen von Google. Ohne eingeschaltete Sprache passiert nichts davon.
+
 **Sprachausgabe.** Geräte-Stimmen (Android-Sprachausgabe) laufen lokal. Nur wenn du eine Online-Stimme wählst, schickt dein Server den Text der jeweiligen Nachricht an einen Microsoft-Sprachdienst (inoffizielle Schnittstelle, ohne Gewähr) und bekommt die Sprache als Audio zurück.
 
 **Stimmen von ElevenLabs, Google, Microsoft Azure und Amazon (optional).** Trägst du in den Einstellungen bei einem dieser Anbieter deine eigenen Zugangsdaten ein (ein Schlüssel, bei Amazon Zugangs-ID und Geheimschlüssel, dazu bei Azure und Amazon die Region) und wählst eine Stimme dieses Anbieters, sendet die App die Texte, die vorgelesen werden (Name und Nachricht), und deine Zugangsdaten direkt an den Anbieter, damit dort die Sprache erzeugt wird: ElevenLabs (api.elevenlabs.io, USA), Google (texttospeech.googleapis.com), Microsoft (Azure Speech, Rechenzentrum in der gewählten Region; passt die Region nicht zum Schlüssel, probiert die App beim Laden der Stimmen weitere Azure-Regionen) oder Amazon (Polly, Rechenzentrum in der gewählten Region; wird dort der Zugriff verweigert, probiert die App beim Laden der Stimmen weitere Amazon-Regionen). Beim Laden der Stimmenliste und bei der Hörprobe werden ebenfalls Zugangsdaten an den Anbieter gesendet. Es gelten die Datenschutzbestimmungen des jeweiligen Anbieters. Die Zugangsdaten bleiben auf deinem Handy (nur mit Passwort in der Sicherung). Ohne eingetragene Zugangsdaten wird nichts an diese Anbieter gesendet; jeder Anbieter lässt sich in den Einstellungen ausblenden.
@@ -48,9 +50,9 @@ Stand: 22. Dezember 2026
 
 # Privacy Policy – IRL4YOU TTS-Chat
 
-Last updated: December 22, 2026
+Last updated: December 24, 2026
 
-**In short:** we do not collect, store or share any data. There are no ads, no analytics or crash reporting services, and no account with us.
+**In short:** we do not collect, store or share any data. There are no ads, no analytics or crash reporting services, and no account with us. Exception: translation, if you switch it on (see below).
 
 **What the app does.** IRL4YOU TTS-Chat reads Twitch, YouTube and Kick chat messages aloud with your phone's text-to-speech. You can use a server you run yourself, or the “No server” direct mode.
 
@@ -81,6 +83,8 @@ Last updated: December 22, 2026
 **Other channels you listen to.** If you are signed in to Twitch, the app also asks Twitch for the title, category and shared chat of up to three other channels you listen to.
 
 **Greeting newcomers (optional, off by default).** The app posts a greeting in your own channel in your name; the texts stay on your phone.
+
+**Translation (optional, off by default).** Chat messages are translated on your phone with Google Translate (Google ML Kit); the messages themselves do not leave the phone for this. When you first switch it on, Google Play downloads the translator and the language data comes from Google. Google's component sends usage and diagnostic data to Google: information about the device and the app, a per-installation identifier, performance and error data, and the configured and detected languages. The data is encrypted in transit; we do not receive it. Google's privacy policy applies. With no language switched on, none of this happens.
 
 **Speech.** Device voices (Android text-to-speech) run locally. Only if you choose an online voice, your server sends the text of the message to a Microsoft speech service (unofficial interface, without warranty) and receives the speech as audio.
 
