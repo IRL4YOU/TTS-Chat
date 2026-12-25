@@ -1,12 +1,12 @@
 # Datenschutzerklärung – IRL4YOU TTS-Chat
 
-Stand: 24. Dezember 2026
+Stand: 25. Dezember 2026
 
 **Kurz gesagt:** Wir sammeln, speichern und teilen keine Daten. Es gibt keine Werbung, keine Analyse- und keine Absturzdienste, kein Konto bei uns. Ausnahme: die Übersetzung, wenn du sie einschaltest (siehe unten).
 
 **Was die App macht.** IRL4YOU TTS-Chat liest Chat-Nachrichten von Twitch, YouTube und Kick mit der Sprachausgabe deines Handys vor. Du kannst dafür den Server nutzen, den du selbst betreibst, oder den Direktmodus „Ohne Server“.
 
-**Auf deinem Handy gespeichert (nur lokal, kein Backup):** Server-Adresse und Zugangs-Token, Kanalliste, Filter, Sperrliste, Aussprache, Sprache und Stimme sowie deine eigenen Notizen zu Chat-Nutzern. Wenn du dich bei Twitch anmeldest (nur für Schreiben, das Anzeigen deiner eigenen Smileys, Moderation, Live-Status mit Zuschauerzahl, Ereignisse und Titel/Kategorie deines Kanals sowie Chat-Befehle wie Raid, Ansagen, Shoutout oder Flüstern, wenn du sie in der Schreibleiste benutzt, per Geräte-Code): Zugangs- und Erneuerungs-Token, Twitch-Nutzer-ID und -Name. Die Eventliste und das Protokoll liegen nur im Speicher und werden nur geteilt, wenn du es selbst teilst.
+**Auf deinem Handy gespeichert (nur lokal, kein Backup):** Server-Adresse und Zugangs-Token, Kanalliste, Filter, Sperrliste, Aussprache, Sprache und Stimme sowie deine eigenen Notizen zu Chat-Nutzern. Wenn du dich bei Twitch anmeldest (nur für Schreiben, das Anzeigen deiner eigenen Smileys, Moderation, Live-Status mit Zuschauerzahl, Ereignisse und Titel/Kategorie deines Kanals sowie Aktionen, die du selbst auslöst, wie Raid, Umfrage, Vorhersage, Clip, Marker, Werbung, Ansage, Shoutout, Flüstern, Titel ändern, VIP/Mod, Verwarnen oder Sperren; die Nutzerkarte fragt bei Twitch ab, seit wann jemand folgt und wie alt das Konto ist, per Geräte-Code): Zugangs- und Erneuerungs-Token, Twitch-Nutzer-ID und -Name. Die Eventliste und das Protokoll liegen nur im Speicher und werden nur geteilt, wenn du es selbst teilst.
 
 **Dein Server.** Mit einem Server schickt die App Token und Kanalliste nur an die Adresse, die du einträgst. Ist „Befehle anzeigen“ oder „!rename“ eingeschaltet, liest dein Handy die Befehle zusätzlich anonym direkt im Twitch-Chat mit; Twitch sieht dabei deine IP-Adresse und den Kanal. Der Server speichert Chat-Nachrichten zeitlich begrenzt (Standard 24 Stunden) und führt Zugriffsprotokolle mit IP-Adressen. Wer einen Server betreibt, auch für andere, ist dafür selbst verantwortlich. Unverschlüsseltes „http://“ lässt die App nur für Adressen im eigenen Netz zu (zum Beispiel 192.168.x.x, 10.x.x.x, localhost, *.local); jede andere Adresse muss „https://“ sein.
 
@@ -50,13 +50,13 @@ Stand: 24. Dezember 2026
 
 # Privacy Policy – IRL4YOU TTS-Chat
 
-Last updated: December 24, 2026
+Last updated: December 25, 2026
 
 **In short:** we do not collect, store or share any data. There are no ads, no analytics or crash reporting services, and no account with us. Exception: translation, if you switch it on (see below).
 
 **What the app does.** IRL4YOU TTS-Chat reads Twitch, YouTube and Kick chat messages aloud with your phone's text-to-speech. You can use a server you run yourself, or the “No server” direct mode.
 
-**Stored on your phone (local only, no backup):** server address and access token, channel list, filters, block list, pronunciation, language and voice, plus your own notes about chat users. If you sign in to Twitch (only for writing, showing your own emotes, moderation, live status with viewer count, events, and title/category of your channel, as well as chat commands such as raid, announcements, shoutout or whisper when you use them in the message bar, via device code): access and refresh tokens, Twitch user ID and name. The event list and the log are kept in memory only and shared only if you share it yourself.
+**Stored on your phone (local only, no backup):** server address and access token, channel list, filters, block list, pronunciation, language and voice, plus your own notes about chat users. If you sign in to Twitch (only for writing, showing your own emotes, moderation, live status with viewer count, events, and title/category of your channel, as well as actions you trigger yourself, such as raid, poll, prediction, clip, marker, ad, announcement, shoutout, whisper, changing the title, VIP/mod, warning or banning; the user card asks Twitch how long someone has been following and how old the account is, via device code): access and refresh tokens, Twitch user ID and name. The event list and the log are kept in memory only and shared only if you share it yourself.
 
 **Your server.** With a server, the app sends the token and channel list only to the address you enter. If “show commands” or “!rename” is on, your phone also reads the commands anonymously from Twitch chat directly; Twitch sees your IP address and the channel. The server stores chat messages for a limited time (default 24 hours) and keeps access logs with IP addresses. Whoever runs a server, including for others, is responsible for it. The app allows unencrypted “http://” only for addresses in your own network (for example 192.168.x.x, 10.x.x.x, localhost, *.local); every other address must use “https://”.
 
