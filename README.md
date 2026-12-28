@@ -8,7 +8,7 @@ Außerdem: Twitch-Ereignisse und Shoutouts ansagen, schreiben und moderieren, ei
 
 Also: Twitch events and shoutouts read aloud, writing and moderating, your own voices (ElevenLabs, Google, Azure, Amazon Polly with your own account), !rename, greeting newcomers, camera battery warning (with IRL4YOU Cam). Kick only without a server and read-only.
 
-**Download:** Google Play (Link folgt / link follows)
+**Download:** [Google Play](https://play.google.com/store/apps/details?id=de.irl4you.chat)
 
 [Datenschutzerklärung / Privacy policy](DATENSCHUTZ.md) · [Nutzungslizenz / Licence](LICENSE.md) · [irl4you.de](https://irl4you.de)
 
