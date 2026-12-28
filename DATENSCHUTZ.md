@@ -2,6 +2,8 @@
 
 Stand: 25. Dezember 2026
 
+Google Play: [IRL4YOU TTS-Chat](https://play.google.com/store/apps/details?id=de.irl4you.chat) · [IRL4YOU Cam](https://play.google.com/store/apps/details?id=de.irl4you.cam.net)
+
 **Kurz gesagt:** Wir sammeln, speichern und teilen keine Daten. Es gibt keine Werbung, keine Analyse- und keine Absturzdienste, kein Konto bei uns. Ausnahme: die Übersetzung, wenn du sie einschaltest (siehe unten).
 
 **Was die App macht.** IRL4YOU TTS-Chat liest Chat-Nachrichten von Twitch, YouTube und Kick mit der Sprachausgabe deines Handys vor. Du kannst dafür den Server nutzen, den du selbst betreibst, oder den Direktmodus „Ohne Server“.
