@@ -1,6 +1,6 @@
 # Datenschutzerklärung – IRL4YOU TTS-Chat
 
-Stand: 25. Dezember 2026
+Stand: 28. Dezember 2026
 
 Google Play: [IRL4YOU TTS-Chat](https://play.google.com/store/apps/details?id=de.irl4you.chat) · [IRL4YOU Cam](https://play.google.com/store/apps/details?id=de.irl4you.cam.net)
 
@@ -30,6 +30,8 @@ Google Play: [IRL4YOU TTS-Chat](https://play.google.com/store/apps/details?id=de
 
 **Umbenennen (optional, standardmäßig aus).** Schreibt ein Zuschauer „!rename“, speichert die App Chatnamen und gewünschten Namen nur auf deinem Handy. Ob er lange genug folgt, fragt sie mit deiner Anmeldung bei Twitch ab; auf Wunsch bestätigt sie die Änderung unter deinem Namen im Chat. Du kannst jeden Eintrag ändern oder löschen.
 
+**Stimmwahl durch Zuschauer.** Wählt ein Zuschauer mit „!voice“ eine Stimme, speichert die App Chatnamen und gewählte Stimme nur auf deinem Handy.
+
 **Kanalsuche.** Bist du bei Twitch angemeldet, schickt die App beim Tippen im Kanalfeld den Namensanfang an die Twitch-Suche.
 
 **Weitere mitgelesene Kanäle.** Bist du bei Twitch angemeldet, fragt die App auch für bis zu drei weitere mitgelesene Kanäle Titel, Kategorie und gemeinsamen Chat bei Twitch ab.
@@ -52,7 +54,7 @@ Google Play: [IRL4YOU TTS-Chat](https://play.google.com/store/apps/details?id=de
 
 # Privacy Policy – IRL4YOU TTS-Chat
 
-Last updated: December 25, 2026
+Last updated: December 28, 2026
 
 **In short:** we do not collect, store or share any data. There are no ads, no analytics or crash reporting services, and no account with us. Exception: translation, if you switch it on (see below).
 
@@ -79,6 +81,8 @@ Last updated: December 25, 2026
 **Who is in the chat (optional, on by default).** The app shows in the chat list who joins or leaves the channel. To do this it reads from Twitch who is in the chat: in your own channel and in channels where you are a moderator, via Twitch's viewer list (permission “read viewer list”, queried every 20 seconds), otherwise via the join messages of Twitch chat. If you are signed in to Twitch, the app reads these messages with your account; your account then appears to others as a silent viewer in the channels you listen to. The names are only shown in the chat list, not read aloud, not stored and not sent to us. The switch is in the filters. If you tap the viewer count, the app fetches the same viewer list for these channels, even if the messages are switched off, and shows it for a short time; it is not stored and not sent to us. For all other channels, the app asks Twitch chat for the names when you tap, without using your account.
 
 **Renaming (optional, off by default).** When a viewer writes “!rename”, the app stores the chat name and the requested name on your phone only. It asks Twitch, using your sign-in, whether the viewer has followed long enough, and can confirm the change in chat in your name. You can edit or delete every entry.
+
+**Voice choice by viewers.** When a viewer picks a voice with “!voice”, the app saves their chat name and the chosen voice on your phone only.
 
 **Channel search.** If you are signed in to Twitch, the app sends the beginning of the name you type in the channel field to Twitch search.
 
