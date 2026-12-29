@@ -1,6 +1,6 @@
 # Datenschutzerklärung – IRL4YOU TTS-Chat
 
-Stand: 28. Dezember 2026
+Stand: 29. Dezember 2026
 
 Google Play: [IRL4YOU TTS-Chat](https://play.google.com/store/apps/details?id=de.irl4you.chat) · [IRL4YOU Cam](https://play.google.com/store/apps/details?id=de.irl4you.cam.net)
 
@@ -34,6 +34,8 @@ Google Play: [IRL4YOU TTS-Chat](https://play.google.com/store/apps/details?id=de
 
 **Kanalsuche.** Bist du bei Twitch angemeldet, schickt die App beim Tippen im Kanalfeld den Namensanfang an die Twitch-Suche.
 
+**Umfragen und Vorhersagen als Moderator.** Dafür öffnet die App Twitchs eigenen Chat in einem Fenster und schickt dort in deinem Namen den Befehl /poll oder /prediction ab. Du meldest dich dafür einmal bei Twitch an; die Anmeldung (Cookies) bleibt im Speicher der App auf deinem Handy, wir erhalten nichts davon. Twitch sieht dabei deine IP-Adresse und den Kanal.
+
 **Weitere mitgelesene Kanäle.** Bist du bei Twitch angemeldet, fragt die App auch für bis zu drei weitere mitgelesene Kanäle Titel, Kategorie und gemeinsamen Chat bei Twitch ab.
 
 **Begrüßung Neuer (optional, standardmäßig aus).** Die App schreibt unter deinem Namen einen Gruß in deinen eigenen Kanal; die Texte bleiben auf deinem Handy.
@@ -54,7 +56,7 @@ Google Play: [IRL4YOU TTS-Chat](https://play.google.com/store/apps/details?id=de
 
 # Privacy Policy – IRL4YOU TTS-Chat
 
-Last updated: December 28, 2026
+Last updated: December 29, 2026
 
 **In short:** we do not collect, store or share any data. There are no ads, no analytics or crash reporting services, and no account with us. Exception: translation, if you switch it on (see below).
 
@@ -85,6 +87,8 @@ Last updated: December 28, 2026
 **Voice choice by viewers.** When a viewer picks a voice with “!voice”, the app saves their chat name and the chosen voice on your phone only.
 
 **Channel search.** If you are signed in to Twitch, the app sends the beginning of the name you type in the channel field to Twitch search.
+
+**Polls and predictions as a moderator.** For this the app opens Twitch’s own chat in a window and sends the command /poll or /prediction there in your name. You sign in to Twitch once for this; the sign-in (cookies) stays in the app’s storage on your phone, we receive nothing of it. Twitch sees your IP address and the channel.
 
 **Other channels you listen to.** If you are signed in to Twitch, the app also asks Twitch for the title, category and shared chat of up to three other channels you listen to.
 
